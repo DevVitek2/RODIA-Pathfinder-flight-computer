@@ -58,6 +58,11 @@ Full schematic: [`images/schematic.pdf`](images/schematic.pdf)
 - SD card module on the extension board needs 5 V, which is not available in flight
 - No flyback diode on the pyro channel: fine for a resistive e-match, not for inductive loads
 
+## Videos
+
+- [`videos/board_showcase.mp4`](videos/board_showcase.mp4): the assembled board with the extension board, close up (Oct 2026)
+- [`videos/pyro_spark_test_1.mp4`](videos/pyro_spark_test_1.mp4), [`videos/pyro_spark_test_2.mp4`](videos/pyro_spark_test_2.mp4): pyro channel spark tests on the bench (Oct 2026)
+
 ## Repository structure
 
 ```
@@ -65,6 +70,7 @@ Full schematic: [`images/schematic.pdf`](images/schematic.pdf)
 ├── README.md
 ├── MR_PCB2_DOCUM_FINAL.pdf                 full Pathfinder documentation (Czech)
 ├── images/                                 renders, schematic blocks, copper layers
+├── videos/                                 board showcase and pyro spark tests
 ├── rodia-pathfinder/                       design files
 │   ├── AVIONICS.md                         pin map, SPI rules, firmware build, hardware status
 │   ├── PCB2.3_JF/                          main board: KiCad project + JLCPCB production files
