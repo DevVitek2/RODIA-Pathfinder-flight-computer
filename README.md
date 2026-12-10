@@ -34,6 +34,13 @@ Full documentation (Czech, 19 pages): [`MR_PCB2_DOCUM_FINAL.pdf`](MR_PCB2_DOCUM_
 |---|---|
 | ![](images/pcb_3d_top.png) | ![](images/pcb_3d_bottom.png) |
 
+| KiCad raytraced render, front angle | KiCad raytraced render, back angle |
+|---|---|
+| ![](images/pcb_render_iso_front.png) | ![](images/pcb_render_iso_back.png) |
+
+More renders: [`top`](images/pcb_render_top.png), [`bottom`](images/pcb_render_bottom.png).
+The XT30 and USB-C connectors appear as bare pads because KiCad's library has no 3D model for them.
+
 Full schematic: [`images/schematic.pdf`](images/schematic.pdf)
 
 ## Status
